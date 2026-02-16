@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    margin-top: 100px;
+    position: relative;
+}
+
+body {
+    position: relative;
+}
+
+/* Watermark */
+body::after {
+    content: "Parineeta Bollineni";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 80px;
+    color: rgba(0, 0, 0, 0.06);
+    z-index: 0;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Make container above watermark */
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4285F4;
+    margin-bottom: 20px;
+}
+
+
+.google-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #4285F4;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.logo-img {
+    width: 120px;
+    margin-bottom: 20px;
+}
+

@@ -1,0 +1,2 @@
+client id: 102068669851-8ilk36hjtg2svpqmgm2o6ujjr31ujibk.apps.googleusercontent.com
+client secret: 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
